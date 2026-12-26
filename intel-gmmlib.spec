@@ -1,6 +1,6 @@
 Name:           intel-gmmlib
 Epoch:          1
-Version:        22.10.2
+Version:        22.11.0
 Release:        1%{?dist}
 Summary:        Intel Graphics Memory Management Library
 License:        MIT and BSD
@@ -52,6 +52,9 @@ find %{buildroot} -name '*.a' -delete
 %{_libdir}/pkgconfig/igdgmm.pc
 
 %changelog
+* Sat Dec 26 2026 Simone Caronni <negativo17@gmail.com> - 1:22.11.0-1
+- Update to 22.11.0.
+
 * Tue Sep 29 2026 Simone Caronni <negativo17@gmail.com> - 1:22.10.2-1
 - Update to 22.10.2.
 
